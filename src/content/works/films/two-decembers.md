@@ -6,6 +6,8 @@ date: 2026-12-12
 kind: 短片
 status: complete
 runtime: 1 分 08 秒
+cover: ../../../assets/covers/film-two-decembers.jpg
+coverAlt: '影片封面。米色的韓紙上，左上寫著韓文片名「두 번의 12월」，下面是「兩個十二月」「首爾的兩個深夜」「Two Decembers」，以及「12·12 군사반란」「12.3 비상계엄」；右側是淡墨的仁王山岩面，山腳一道弧線是中央廳的圓頂；中間一筆淡墨是漢江；左下三筆是國會；最下面寫著「1979. 12. 12. — 2024. 12. 3.」。'
 sources:
   - title: "정선（鄭敾），〈인왕제색도〉（仁王霽色圖），1751"
     url: https://commons.wikimedia.org/wiki/File:Inwangjesaekdo.jpg
@@ -17,7 +19,7 @@ sources:
     url: https://github.com/notofonts/noto-cjk
     note: "字型。片中的中文。SIL Open Font License 1.1。"
   - title: "〈본조아리랑〉（1926 年電影《아리랑》主題歌）"
-    note: "配樂旋律。編曲 김영환（1898–1936），公有領域。只用旋律，沒有用歌詞；配器為本片自配。"
+    note: "配樂旋律。編曲 김영환（1898–1936），公有領域。只用旋律，沒有用歌詞；配器為本片自配，其中북、징、술대的聲音為程式合成。"
   - title: "국악기 디지털 음원：가야금 단음(약-중-강)"
     url: https://www.gugak.go.kr/digitaleum/front/extend/list.do
     note: "配樂。가야금單音錄音，演奏 윤다영。국립국악원（National Gugak Center），공공누리 제1유형（出處標示）。"
@@ -39,7 +41,6 @@ sources:
   - title: "KMDb 한국영화데이터베이스：김영환（金永煥）"
     url: https://www.kmdb.or.kr/db/per/00005490
     note: "參考。〈본조아리랑〉編曲者김영환的生卒年。한국영상자료원（Korean Film Archive）。"
-draft: true
 ---
 1979 年 12 月 12 日夜裡，首爾發生 12·12 軍事叛亂。隔天的報紙只寫了「경미한 충돌」（輕微衝突）。城市不知道。
 
