@@ -2,10 +2,12 @@
 title: 自由16
 titleEn: Sixteen Decembers
 summary: "2010 年 12 月 10 日，諾貝爾和平獎頒給劉曉波；他在獄中，家人也無法出席，獎章和證書放在一張空椅子上。十六年來，每年這一天，同一道冬天的光照過它一次。"
-date: 2026-12-10
+date: 2026-12-11
 kind: 短片
 status: complete
 runtime: 1 分 05 秒
+cover: ../../../assets/covers/film-sixteen-decembers.jpg
+coverAlt: '影片封面。淺色的牆上有一道窗框形狀的斜光，牆前是一張木扶手椅，椅背和椅面是藍色的布；椅面上放著一個深藍色的夾子和一個紅色的小盒子。上方寫著「自由16」、「2010-12-10 → 2026-12-10」與「劉曉波」。'
 sources:
   - title: Time Lapse Video of an Ocean View
     url: https://www.pexels.com/video/time-lapse-video-of-an-ocean-view-6522853/
@@ -81,7 +83,7 @@ sources:
     note: 參考（典禮以〈索爾維格之歌〉開場）。挪威王室網站。
   - title: "China airbrushing Nobel peace prize from internet. Even 'empty chair' isn't safe."
     url: https://www.csmonitor.com/World/Global-News/2010/1210/China-airbrushing-Nobel-peace-prize-from-internet.-Even-empty-chair-isn-t-safe
-    note: 參考（「空椅子」在中文網路上被刪）。Peter Ford，The Christian Science Monitor，2010 年 12 月 10 日。
+    note: 參考（「空椅子」在中國的網路上被刪）。Peter Ford，The Christian Science Monitor，2010 年 12 月 10 日。
   - title: Chair left empty for jailed Chinese Nobel winner
     url: https://www.nbcnews.com/id/wbna40601142
     note: 參考（空椅子與椅子後方的肖像）。msnbc.com 報導（今在 NBC News 網站），2010 年 12 月 10 日。
@@ -91,9 +93,8 @@ sources:
   - title: Peer Gynt (Grieg)
     url: https://en.wikipedia.org/wiki/Peer_Gynt_(Grieg)
     note: 參考（〈索爾維格之歌〉的創作與首演年代）。英文維基百科。
-draft: true
 ---
-2010 年 12 月 10 日下午一點，奧斯陸市政廳。諾貝爾和平獎頒給劉曉波。他在獄中，家人也無法出席，獎章和證書放在一張空椅子上。那天，「空椅子」三個字在中文網路上，發出去幾分鐘就被刪掉。
+2010 年 12 月 10 日下午一點，奧斯陸市政廳。諾貝爾和平獎頒給劉曉波。他在獄中，家人也無法出席，獎章和證書放在一張空椅子上。那天，「空椅子」三個字在中國的網路上，發出去幾分鐘就被刪掉。
 
 2017 年 7 月 13 日，他在瀋陽離世，61 歲。椅子一直空著。
 
